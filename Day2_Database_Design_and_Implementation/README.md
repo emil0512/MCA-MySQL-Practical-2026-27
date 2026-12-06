@@ -2,36 +2,36 @@
 
 **Database Creation**
 
-![DATABASE_CREATION](Screenshots/DATABASE_CREATION.png)
+![DATABASE_CREATION](Screenshots/01_DATABASE_CREATION.png)
 
 **Table Creation**
 
-![CREATE_TABLES](Screenshots/CREATE_TABLES.png)
+![CREATE_TABLES](Screenshots/02_CREATE_TABLES.png)
 
 **Show Tables**
 
-![SHOW_TABLES](Screenshots/SHOW_TABLES.png)
+![SHOW_TABLES](Screenshots/03_SHOW_TABLES.png)
 
 **Verify Structures**
 
 Describe Doctor
 
-![DESCRIBEDOCTOR](Screenshots/DESCRIBEDOCTOR.png)
+![DESCRIBEDOCTOR](Screenshots/03_DESCRIBEDOCTOR.png)
 
 Describe Patient
 
-![DESCRIBEPATIENT](Screenshots/DESCRIBEPATIENT.png)
+![DESCRIBEPATIENT](Screenshots/03_DESCRIBEPATIENT.png)
 
 Describe Department
 
-![DESCRIBEDEPARTMENT](Screenshots/DESCRIBEDEPARTMENT.png)
+![DESCRIBEDEPARTMENT](Screenshots/03_DESCRIBEDEPARTMENT.png)
 
 Describe Appointment
 
-![DESCRIBEAPPOINTMENT](Screenshots/DESCRIBEAPPOINTMENT.png)
+![DESCRIBEAPPOINTMENT](Screenshots/03_DESCRIBEAPPOINTMENT.png)
 
 **Insert Values**
 
-![INSERT_VALUES](Screenshots/INSERT_VALUES.png)
+![INSERT_VALUES](Screenshots/04_INSERT_VALUES.png)
 
 
