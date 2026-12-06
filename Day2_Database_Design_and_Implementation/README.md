@@ -28,7 +28,7 @@ Describe Department
 
 Describe Appointment
 
-![DESCRIBEAPPOINTMENT](Screenshots/03_DESCRIBEAPPOINTMENT.png)
+![DESCRIBEAPPOINTMENT](Screenshots/03_D03_DESCRIBEAPPOINTMENT.png)
 
 **Insert Values**
 
