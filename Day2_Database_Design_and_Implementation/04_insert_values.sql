@@ -32,4 +32,4 @@ INSERT INTO appointment (appointment_date, status, doctor_id, patient_id)
 VALUES 
 ('2026-12-10 10:30:00', 'Scheduled', 1, 1),
 ('2026-12-11 14:00:00', 'Completed', 2, 2),
-('2026-12-12 09:15:00', DEFAULT, 3, 3);  -- uses default 'Scheduled'
+('2026-12-12 09:15:00', DEFAULT, 3, 3);  
