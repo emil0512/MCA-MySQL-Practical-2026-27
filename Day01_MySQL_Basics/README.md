@@ -6,6 +6,7 @@
 ![DATABASES](Screenshots/DATABASES.png)
 
 **CREATE A DATABASE**
+
 CREATE DATABASE college_db; 
 SHOW DATABASES; 
 USE college_db; 
