@@ -5,7 +5,7 @@
 **SHOW DATABASES;**
 ![DATABASES](Screenshots/DATABASES.png)
 
-**CREATE A DATABASE **
+**CREATE A DATABASE**
 CREATE DATABASE college_db; 
 SHOW DATABASES; 
 USE college_db; 
@@ -18,6 +18,7 @@ department_id INT PRIMARY KEY AUTO_INCREMENT,
 department_name VARCHAR(50) NOT NULL UNIQUE, 
 building VARCHAR(50) DEFAULT 'Main Block' 
 ); 
+
 DESCRIBE department; 
 ![DEPARTMENT_TABLE](Screenshots/DEPARTMENT_TABLE.png)
 
