@@ -1,20 +1,63 @@
-**Day 1 : Session 1 : MySQL Basics**
+**DAY1 : SESSION 1 : MYSQL BASICS**
 
-**Version**
-
+**SELECT VERSION(); **
 ![VERSION](Screenshots/VERSION.png)
-
-**Database Creation**
-
-![Database Creation](Screenshots/DATABASE_CREATION.png)
-
-**Show Databases**
-
+**SHOW DATABASES;**
 ![DATABASES](Screenshots/DATABASES.png)
 
-**Create Department Table**
+**CREATE A DATABASE **
+CREATE DATABASE college_db; 
+SHOW DATABASES; 
+USE college_db; 
+![DATABASE_CREATION](Screenshots/ DATABASE_CREATION.png)
 
-![CREATE_DEPARTEMENT_TABLE](Screenshots/DATABASE_CREATION.png)
+**Understanding CREATE TABLE **
+CREATE TABLE department 
+( 
+department_id INT PRIMARY KEY AUTO_INCREMENT, 
+department_name VARCHAR(50) NOT NULL UNIQUE, 
+building VARCHAR(50) DEFAULT 'Main Block' 
+); 
+DESCRIBE department; 
+![DEPARTMENT_TABLE](Screenshots/ DEPARTMENT_TABLE.png)
+
+**CREATE A STUDENT TABLE **
+CREATE TABLE student 
+( 
+student_id INT PRIMARY KEY AUTO_INCREMENT, 
+student_name VARCHAR(60) NOT NULL, 
+email VARCHAR(100) UNIQUE NOT NULL, 
+age INT CHECK (age >= 18), 
+admission_date DATE NOT NULL, 
+status VARCHAR(20) DEFAULT 'Active', 
+); 
+DESCRIBE student; 
+![STUDENT_TABLE](Screenshots/ STUDENT_TABLE.png)
+
+**SHOW TABLES; **
+![TABLES](Screenshots/ TABLES.png)
+
+**CREATE A COURSE TABLE **
+CREATE TABLE course 
+DESCRIBE course; 
+![COURSE_TABLE](Screenshots/ COURSE_TABLE.png)
+
+**INSERT VALUES**
+INSERT INTO department  
+SELECT * FROM department; 
+INSERT INTO student 
+![INSERTVALUES](Screenshots/ INSERTVALUES.png)
+![SELECT_STUDENT](Screenshots/ SELECT_STUDENT.png)
+
+**CREATE A DATABASE NAMED LIBRARY_DB. **
+TABLE 1: BOOK 
+TABLE 2: MEMBER 
+![SESSION1-SHOW TABLES](Screenshots/ SESSION1-SHOW TABLES.png)
+![SHOW_BOOK](Screenshots/ SHOW_BOOK.png)
+![SHOW_MEMBER](Screenshots/ SHOW_MEMBER.png)
+
+
+
 
 
 
