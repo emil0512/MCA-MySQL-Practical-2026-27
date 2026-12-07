@@ -8,11 +8,14 @@
 **CREATE A DATABASE**
 
 CREATE DATABASE college_db; 
+
 SHOW DATABASES; 
+
 USE college_db; 
 ![DATABASE_CREATION](Screenshots/DATABASE_CREATION.png)
 
 **Understanding CREATE TABLE**
+
 CREATE TABLE department 
 ( 
 department_id INT PRIMARY KEY AUTO_INCREMENT, 
@@ -24,6 +27,7 @@ DESCRIBE department;
 ![DEPARTMENT_TABLE](Screenshots/DEPARTMENT_TABLE.png)
 
 **CREATE A STUDENT TABLE**
+
 CREATE TABLE student 
 ( 
 student_id INT PRIMARY KEY AUTO_INCREMENT, 
@@ -33,6 +37,7 @@ age INT CHECK (age >= 18),
 admission_date DATE NOT NULL, 
 status VARCHAR(20) DEFAULT 'Active', 
 ); 
+
 DESCRIBE student; 
 ![STUDENT_TABLE](Screenshots/STUDENT_TABLE.png)
 
@@ -40,19 +45,26 @@ DESCRIBE student;
 ![TABLES](Screenshots/TABLES.png)
 
 **CREATE A COURSE TABLE**
+
 CREATE TABLE course 
+
 DESCRIBE course; 
 ![COURSE_TABLE](Screenshots/COURSE_TABLE.png)
 
 **INSERT VALUES**
+
 INSERT INTO department  
-SELECT * FROM department; 
+
+SELECT * FROM department;
+
 INSERT INTO student 
 ![INSERTVALUES](Screenshots/INSERTVALUES.png)
 ![SELECT_STUDENT](Screenshots/SELECT_STUDENT.png)
 
-**CREATE A DATABASE NAMED LIBRARY_DB.**
+**CREATE A DATABASE NAMED LIBRARY_DB**
+
 TABLE 1: BOOK 
+
 TABLE 2: MEMBER 
 ![SESSION1-SHOW TABLES](Screenshots/SESSION1-SHOW%20TABLES.png)
 ![SHOW_BOOK](Screenshots/SHOW_BOOK.png)
