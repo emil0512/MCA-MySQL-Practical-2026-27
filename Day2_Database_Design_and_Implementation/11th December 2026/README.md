@@ -32,8 +32,8 @@ Q8. Rename the column phone to mobile_number using ALTER TABLE ... RENAME COLUMN
 
 Q9. Add a CHECK constraint to the student table (after creation) that ensures age <= 60: ALTER TABLE ... ADD CONSTRAINT chk_age_max CHECK (age <= 60); Then test it by attempting to insert a student aged 65 and record the error.
 
-![ PART B Q9_01](Screenshots/PART%20B%20Q9_01.png)
-![ PART B Q90_02](Screenshots/PART%20B%20Q9_02.png)
+![ PART B Q9_01](Screenshots/PARTB%20Q9_01.png)
+![ PART B Q90_02](Screenshots/PARTB%20Q9_02.png)
 
 Q10. Add a DEFAULT value to the building column of the department table: ALTER TABLE department ALTER COLUMN building SET DEFAULT 'Main Block'; Test it by inserting a department without specifying building. 
 
