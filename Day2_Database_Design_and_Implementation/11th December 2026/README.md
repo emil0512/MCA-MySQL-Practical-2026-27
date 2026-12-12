@@ -1,4 +1,5 @@
 Part A – CREATE INDEX
+
 Q1. Create an index named idx_student_name on the student_name column of the student table. Then run SHOW INDEX FROM student; and identify the Key_name, Column_name, and Non_unique columns in the output. 
 ![ PART A Q1](Screenshots/PART A Q1.png)
 Q2. Create a unique index named idx_course_code on the course_code column of the course table. What error do you get if you try to create it as a non-unique index when duplicate values already exist? (Test by inserting two courses with the same code first, if permitted.) 
@@ -54,5 +55,4 @@ Q19. Using library_db, write a single script that:
 
 Q20. Write a script that safely resets the book table for a fresh test run without dropping the table structure: remove all rows, reset the auto-increment counter to 1, and confirm the row count is zero. (Hint: TRUNCATE resets AUTO_INCREMENT automatically — explain why this is preferable to DELETE here.) 
 ![PARTE Q20](Screenshots/PARTE Q20.png)
-
 
