@@ -133,6 +133,35 @@
 
 ![ACTIVITY6-Q5](Screenshots/ACTIVITY6-Q6.png)
 
+**SIMPLE SELECT STATEMENTS**
+
+1.	Display all records from the Students table.
+
+![ACTIVITY7-Q1](Screenshots/ACTIVITY7-Q1.png)
+
+2.	Display all records from the TrainingPrograms table.
+
+![ACTIVITY7-Q2](Screenshots/ACTIVITY7-Q2.png)
+
+3.	Display all records from the Registrations table.
+
+![ACTIVITY7-Q3](Screenshots/ACTIVITY7-Q3.png)
+
+4.	Display only StudentName, Department and CGPA from the Students table.
+
+![ACTIVITY7-Q4](Screenshots/ACTIVITY7-Q4.png)
+
+5.	Display only ProgramName and Fee from the TrainingPrograms table.
+
+![ACTIVITY7-Q5](Screenshots/ACTIVITY7-Q5.png)
+
+6.	Display StudentID, ProgramID and Status from the Registrations table.
+
+![ACTIVITY7-Q6](Screenshots/ACTIVITY7-Q6.png)
+
+7.	Display the names and CGPAs of all students, using meaningful column aliases.
+
+![ACTIVITY7-Q7](Screenshots/ACTIVITY7-Q7.png)
 
 
 
