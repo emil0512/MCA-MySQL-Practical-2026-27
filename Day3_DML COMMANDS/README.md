@@ -107,6 +107,32 @@
 
 ![ACTIVITY5-Q5](Screenshots/ACTIVITY5-Q5.png)
 
+**Transaction management – ROLLBACK**
+
+1.	Display the current fee of a training programme.
+
+![ACTIVITY6-Q1](Screenshots/ACTIVITY6-Q1.png)
+
+2.	Update the fee to an incorrect amount.
+
+![ACTIVITY6-Q2](Screenshots/ACTIVITY6-Q2.png)
+
+3.	Display the modified fee.
+
+![ACTIVITY6-Q3](Screenshots/ACTIVITY6-Q3.png)
+
+4.	Execute ROLLBACK.
+
+![ACTIVITY6-Q4](Screenshots/ACTIVITY6-Q4.png)
+
+5.	Retrieve the fee again and verify that the original value has been restored.
+
+![ACTIVITY6-Q5](Screenshots/ACTIVITY6-Q5.png)
+
+6.	Perform another update and execute COMMIT to distinguish between the two transaction operations.
+
+![ACTIVITY6-Q5](Screenshots/ACTIVITY6-Q6.png)
+
 
 
 
