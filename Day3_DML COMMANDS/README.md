@@ -45,5 +45,28 @@
 
 ![ACTIVITY2-Q6](Screenshots/ACTIVITY2-Q6.png)
 
+**Delete records**
+
+1.	Delete a registration using its RegistrationID.
+
+![ACTIVITY3-Q1](Screenshots/ACTIVITY3-Q1.png)
+
+2.	Delete all cancelled registrations.
+
+![ACTIVITY3-Q2](Screenshots/ACTIVITY3-Q2.png)
+
+3.	Delete registrations belonging to a particular training programme.
+
+![ACTIVITY3-Q3](Screenshots/ACTIVITY3-Q3.png)
+
+4.	Verify that the intended records have been deleted.
+
+![ACTIVITY3-Q4](Screenshots/ACTIVITY3-Q4.png)
+
+5.	Attempt to delete a student who has an associated registration. Observe the effect of referential integrity constraints.
+
+![ACTIVITY3-Q5](Screenshots/ACTIVITY3-Q5.png)
+
+
 
 
