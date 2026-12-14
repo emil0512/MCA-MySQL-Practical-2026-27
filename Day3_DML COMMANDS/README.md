@@ -18,3 +18,32 @@
 ![ACTIVITY1-VERIFY_REGISTRATION](Screenshots/ACTIVITY1-VERIFY_REGISTRATION.png)
 ![ACTIVITY1-VERIFY_STUDENTTABLES](Screenshots/ACTIVITY1-VERIFY_STUDENTTABLES.png)
 ![ACTIVITY1-VERIFY_TRAINING](Screenshots/ACTIVITY1-VERIFY_TRAINING.png)
+
+**Update existing records**
+
+1.	Change the city of a student whose StudentID is specified.
+
+![ACTIVITY2-Q1](Screenshots/ACTIVITY2-Q1.png)
+
+2.	Update the CGPA of a particular student.
+
+![ACTIVITY2-Q2](Screenshots/ACTIVITY2-Q2.png)
+
+3.	Increase the fee of a selected training programme by 10%.
+
+![ACTIVITY2-Q3](Screenshots/ACTIVITY2-Q3.png)
+
+4.	Change the status of a student's registration from Registered to Completed.
+
+![ACTIVITY2-Q4](Screenshots/ACTIVITY2-Q4.png)
+
+5.	Update the scores of all students registered for a particular training programme.
+
+![ACTIVITY2-Q5](Screenshots/ACTIVITY2-Q5.png)
+
+6.	Update the status of all registrations belonging to a particular programme.
+
+![ACTIVITY2-Q6](Screenshots/ACTIVITY2-Q6.png)
+
+
+
