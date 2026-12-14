@@ -89,6 +89,27 @@
 
 ![ACTIVITY4-Q5](Screenshots/ACTIVITY4-Q5.png)
 
+**Transaction Management**
+
+1.	Display the existing fee of a selected training programme.
+
+![ACTIVITY5-Q1](Screenshots/ACTIVITY5-Q1.png)
+
+2.	Increase the programme fee by 500.
+
+![ACTIVITY5-Q2](Screenshots/ACTIVITY5-Q2.png)
+
+3.	Verify the updated fee.
+
+![ACTIVITY5-Q3](Screenshots/ACTIVITY5-Q3.png)
+
+4.	Execute COMMIT to permanently save the change.
+
+![ACTIVITY5-Q4](Screenshots/ACTIVITY5-Q4.png)
+
+5.	Close the current transaction and verify that the updated fee remains available.
+
+![ACTIVITY5-Q5](Screenshots/ACTIVITY5-Q5.png)
 
 
 
