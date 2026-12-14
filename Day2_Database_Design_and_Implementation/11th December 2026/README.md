@@ -6,7 +6,7 @@ Q1. Create an index named idx_student_name on the student_name column of the stu
 
 Q2. Create a unique index named idx_course_code on the course_code column of the course table. What error do you get if you try to create it as a non-unique index when duplicate values already exist? (Test by inserting two courses with the same code first, if permitted.) 
 
-![PART A – Q2](Screenshots/PART%20A%20–%20Q2.png)
+![PART A – Q2](Screenshots/PART%20A%20-%20Q2.png)
 
 Q3. Create a composite index named idx_dept_status on (department_id, status) in the student table. Explain in one sentence why a composite index might be useful for a query such as: SELECT * FROM student WHERE department_id = 1 AND status = 'Active'; Note: indexes matter most on large tables; here we only verify syntax and metadata via SHOW INDEX.
 
