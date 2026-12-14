@@ -84,7 +84,7 @@ Q19. Using library_db, write a single script that:
 ![PART E Q19 SHOW TABLES](Screenshots/PART%20E%20Q19%20SHOW%20TABLES.png)
 ![PARTE Q19 DESCRIBE BOOK](Screenshots/PARTE%20Q19%20DESCRIBE%20BOOK.png)
 ![PART E Q19 DESCRIBE MEMBER](Screenshots/PART%20E%20Q19%20DESCRIBE%20MEMBER.png)
-![PART E Q19 DESCRIBE BOOK_01](Screenshots/PART%20E%20Q19%20DESCRIBE%20BOOK_01.png)
+![PART E Q19 DESCRIBE BOOK_01](Screenshots/PART%20E%20Q19%20DESCRIBE%20BOOK%20_01.png)
 
 Q20. Write a script that safely resets the book table for a fresh test run without dropping the table structure: remove all rows, reset the auto-increment counter to 1, and confirm the row count is zero. (Hint: TRUNCATE resets AUTO_INCREMENT automatically — explain why this is preferable to DELETE here.)
 
