@@ -103,10 +103,6 @@
 
 ![ACTIVITY5-Q3](Screenshots/ACTIVITY5-Q3.png)
 
-4.	Execute COMMIT to permanently save the change.
-
-![ACTIVITY5-Q4](Screenshots/ACTIVITY5-Q4.png)
-
 5.	Close the current transaction and verify that the updated fee remains available.
 
 ![ACTIVITY5-Q5](Screenshots/ACTIVITY5-Q5.png)
