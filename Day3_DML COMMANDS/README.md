@@ -67,6 +67,29 @@
 
 ![ACTIVITY3-Q5](Screenshots/ACTIVITY3-Q5.png)
 
+**Insert records using subquery**
+
+1.	Insert the details of all eligible students from the Students table into ScholarshipStudents using a subquery.
+
+![ACTIVITY4-Q1](Screenshots/ACTIVITY4-Q1.png)
+
+2.	Display all records in ScholarshipStudents.
+
+![ACTIVITY4-Q2](Screenshots/ACTIVITY4-Q2.png)
+
+3.	Change the CGPA of one student in the original Students table so that the student becomes eligible.
+
+![ACTIVITY4-Q3](Screenshots/ACTIVITY4-Q3.png)
+
+4.	Execute another INSERT statement using a subquery to add newly eligible students.
+
+![ACTIVITY4-Q4](Screenshots/ACTIVITY4-Q4.png)
+
+5.	Verify that the scholarship table contains the expected records.
+
+![ACTIVITY4-Q5](Screenshots/ACTIVITY4-Q5.png)
+
+
 
 
 
