@@ -1,8 +1,9 @@
-CREATE TABLES
+**CREATE TABLES**
+
 ![01_STUDENTTABLE](Screenshots/01_STUDENTTABLE.png)
 ![01_CREATEOTHERTABLES](Screenshots/01_CREATEOTHERTABLES.png)
 
-Inserting records into tables
+**Inserting records into tables**
 
 1.	Insert details of at least 10 students into the Students table.
 ![ACTIVITY1-INSERT_STUDENTS](Screenshots/ACTIVITY1-INSERT_STUDENTS.png)
