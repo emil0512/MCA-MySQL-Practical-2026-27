@@ -193,6 +193,32 @@
 
 ![ACTIVITY8-Q7](Screenshots/ACTIVITY8-Q7.png)
 
+**Using DISTINCT**
+
+1.	Display the different departments represented in the Students table.
+
+![ACTIVITY9-Q1](Screenshots/ACTIVITY9-Q1.png)
+
+2.	Display the different cities from which students come.
+
+![ACTIVITY9-Q2](Screenshots/ACTIVITY9-Q2.png)
+
+3.	Display the different registration statuses.
+
+![ACTIVITY9-Q3](Screenshots/ACTIVITY9-Q3.png)
+
+4.	Display the different semesters represented in the Students table.
+
+![ACTIVITY9-Q4](Screenshots/ACTIVITY9-Q4.png)
+
+5.	Display the unique combinations of Department and City.
+
+![ACTIVITY9-Q5](Screenshots/ACTIVITY9-Q5.png)
+
+6.	Display the different training programmes for which students have registered.
+
+![ACTIVITY9-Q6](Screenshots/ACTIVITY9-Q6.png)
+
 
 
 
