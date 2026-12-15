@@ -163,5 +163,36 @@
 
 ![ACTIVITY7-Q7](Screenshots/ACTIVITY7-Q7.png)
 
+**Arithmetic operators in SQL statements**
+
+1.	Display the programme fee with an additional ₹500 administrative charge.
+
+![ACTIVITY8-Q1](Screenshots/ACTIVITY8-Q1.png)
+
+2.	Display the programme fee after a 10% increase.
+
+![ACTIVITY8-Q2](Screenshots/ACTIVITY8-Q2.png)
+
+3.	Display the programme fee after providing a 15% discount.
+
+![ACTIVITY8-Q3](Screenshots/ACTIVITY8-Q3.png)
+
+4.	Display the CGPA of each student multiplied by 10 as a percentage-equivalent indicator (for practice purposes).
+
+![ACTIVITY8-Q4](Screenshots/ACTIVITY8-Q4.png)
+
+5.	Display each student's CGPA and the difference between the CGPA and 8.0.
+
+![ACTIVITY8-Q5](Screenshots/ACTIVITY8-Q5.png)
+
+6.	Display the registration score increased by 5 bonus marks.
+
+![ACTIVITY8-Q6](Screenshots/ACTIVITY8-Q6.png)
+
+7.	Display the remaining fee after deducting a ₹1,000 advance payment from each programme fee.
+
+![ACTIVITY8-Q7](Screenshots/ACTIVITY8-Q7.png)
+
+
 
 
