@@ -275,6 +275,28 @@
 
 ![ACTIVITY11-Q5](Screenshots/ACTIVITY11-Q5.png)
 
+**Using IN**
+
+1.	Display students belonging to the MCA, MBA or BCA departments.
+
+![ACTIVITY12-Q1](Screenshots/ACTIVITY12-Q1.png)
+
+2.	Display students from Kottayam, Idukki or Ernakulam.
+
+![ACTIVITY12-Q2](Screenshots/ACTIVITY12-Q2.png)
+
+3.	Display registrations whose status is either Registered or Completed.
+
+![ACTIVITY12-Q3](Screenshots/ACTIVITY12-Q3.png)
+
+4.	Display training programmes conducted by either of two specified trainers.
+
+![ACTIVITY12-Q4](Screenshots/ACTIVITY12-Q4.png)
+
+5.	Display students belonging to Semester 2, 3 or 4.
+
+![ACTIVITY12-Q5](Screenshots/ACTIVITY12-Q5.png)
+
 
 
 
