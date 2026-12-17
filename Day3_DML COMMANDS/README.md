@@ -253,6 +253,28 @@
 
 ![ACTIVITY10-Q8](Screenshots/ACTIVITY10-Q8.png)
 
+**Using BETWEEN**
+
+1.	Display students whose CGPA is between 7.0 and 8.5.
+
+![ACTIVITY11-Q1](Screenshots/ACTIVITY11-Q1.png)
+
+2.	Display students whose CGPA is between 6.0 and 7.5.
+
+![ACTIVITY11-Q2](Screenshots/ACTIVITY11-Q2.png)
+
+3.	Display training programmes whose fees are between ₹3,000 and ₹8,000.
+
+![ACTIVITY11-Q3](Screenshots/ACTIVITY11-Q3.png)
+
+4.	Display registrations with scores between 60 and 80.
+
+![ACTIVITY11-Q4](Screenshots/ACTIVITY11-Q4.png)
+
+5.	Display students whose semester is between 2 and 4.
+
+![ACTIVITY11-Q5](Screenshots/ACTIVITY11-Q5.png)
+
 
 
 
