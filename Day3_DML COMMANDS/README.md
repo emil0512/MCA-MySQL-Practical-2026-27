@@ -297,6 +297,21 @@
 
 ![ACTIVITY12-Q5](Screenshots/ACTIVITY12-Q5.png)
 
+**Using ALL with a subquery**
+
+1.	Display students whose CGPA is greater than ALL the CGPAs of students belonging to a specified department.
+
+![ACTIVITY13-Q1](Screenshots/ACTIVITY13-Q1.png)
+
+2.	Display registrations whose score is greater than ALL the scores obtained by students in a specified training programme.
+
+![ACTIVITY13-Q2](Screenshots/ACTIVITY13-Q2.png)
+
+3.	Display training programmes whose fees are greater than ALL the fees of programmes conducted by a particular trainer (assuming the comparison set is non-empty).
+
+![ACTIVITY13-Q3](Screenshots/ACTIVITY13-Q3.png)
+
+
 
 
 
