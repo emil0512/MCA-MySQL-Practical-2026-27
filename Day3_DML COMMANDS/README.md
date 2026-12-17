@@ -219,6 +219,40 @@
 
 ![ACTIVITY9-Q6](Screenshots/ACTIVITY9-Q6.png)
 
+**Conditional restrictions – Comparison operators**
+
+1.	Display students whose CGPA is greater than 8.0.
+
+![ACTIVITY10-Q1](Screenshots/ACTIVITY10-Q1.png)
+
+2.	Display students whose CGPA is less than 6.0.
+
+![ACTIVITY10-Q2](Screenshots/ACTIVITY10-Q2.png)
+
+3.	Display students whose CGPA is equal to 8.5.
+
+![ACTIVITY10-Q3](Screenshots/ACTIVITY10-Q3.png)
+
+4.	Display students whose CGPA is not equal to 7.0.
+
+![ACTIVITY10-Q4](Screenshots/ACTIVITY10-Q4.png)
+
+5.	Display students whose CGPA is greater than or equal to 7.0.
+
+![ACTIVITY10-Q5](Screenshots/ACTIVITY10-Q5.png)
+
+6.	Display students whose CGPA is less than or equal to 6.5.
+
+![ACTIVITY10-Q6](Screenshots/ACTIVITY10-Q6.png)
+
+7.	Display training programmes whose fees are greater than ₹5,000.
+
+![ACTIVITY10-Q7](Screenshots/ACTIVITY10-Q7.png)
+
+8.	Display registrations where the score is less than 50.
+
+![ACTIVITY10-Q8](Screenshots/ACTIVITY10-Q8.png)
+
 
 
 
