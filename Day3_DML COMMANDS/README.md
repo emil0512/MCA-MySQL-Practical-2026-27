@@ -311,6 +311,31 @@
 
 ![ACTIVITY13-Q3](Screenshots/ACTIVITY13-Q3.png)
 
+**Using LIKE**
+
+1.	Display students whose names begin with the letter 'A'.
+
+![ACTIVITY14-Q1](Screenshots/ACTIVITY14-Q1.png)
+
+2.	Display students whose names end with the letter 'a'.
+
+![ACTIVITY14-Q2](Screenshots/ACTIVITY14-Q2.png)
+
+3.	Display students whose names contain the letter sequence 'an'.
+
+![ACTIVITY14-Q3](Screenshots/ACTIVITY14-Q3.png)
+
+4.	Display students whose names have 'a' as the second character.
+
+![ACTIVITY14-Q4](Screenshots/ACTIVITY14-Q4.png)
+
+5.	Display training programmes whose names contain the word 'Java'.
+
+![ACTIVITY14-Q5](Screenshots/ACTIVITY14-Q5.png)
+
+6.	Display students whose names contain exactly five characters.
+
+![ACTIVITY14-Q6](Screenshots/ACTIVITY14-Q6.png)
 
 
 
