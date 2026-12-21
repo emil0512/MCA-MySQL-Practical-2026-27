@@ -338,5 +338,26 @@
 ![ACTIVITY14-Q6](Screenshots/ACTIVITY14-Q6.png)
 
 
+**Using IS NULL and IS NOT NULL**
+
+1.	Display students whose City is NULL.
+
+![ACTIVITY15-Q1](Screenshots/ACTIVITY15-Q1.png)
+
+2.	Display students whose City is NOT NULL.
+
+![ACTIVITY15-Q2](Screenshots/ACTIVITY15-Q2.png)
+
+3.	Display registrations whose Score is NULL.
+
+![ACTIVITY15-Q3](Screenshots/ACTIVITY15-Q3.png)
+
+4.	Display registrations whose Score is NOT NULL.
+
+![ACTIVITY15-Q4](Screenshots/ACTIVITY15-Q4.png)
+
+5.	Display students whose CGPA is NULL, if such records exist.
+
+![ACTIVITY15-Q5](Screenshots/ACTIVITY15-Q5.png)
 
 
