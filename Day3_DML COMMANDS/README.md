@@ -360,4 +360,141 @@
 
 ![ACTIVITY15-Q5](Screenshots/ACTIVITY15-Q5.png)
 
+**Using AND**
+
+1.	Display students whose CGPA is greater than 7.5 AND whose department is MCA.
+
+![ACTIVITY16-Q1](Screenshots/ACTIVITY16-Q1.png)
+
+2.	Display students whose CGPA is greater than 8.0 AND who belong to Semester 2.
+
+![ACTIVITY16-Q2](Screenshots/ACTIVITY16-Q2.png)
+
+3.	Display students from Kottayam AND whose CGPA is greater than 7.0.
+
+![ACTIVITY16-Q3](Screenshots/ACTIVITY16-Q3.png)
+
+4.	Display registrations whose status is Completed AND whose score is greater than 70.
+
+![ACTIVITY16-Q4](Screenshots/ACTIVITY16-Q4.png)
+
+**Using OR**
+
+1.	Display students belonging to either the MCA or MBA department.
+
+![ACTIVITY17-Q1](Screenshots/ACTIVITY17-Q1.png)
+
+2.	Display students from either Kottayam or Idukki.
+
+![ACTIVITY17-Q2](Screenshots/ACTIVITY17-Q2.png)
+
+3.	Display students whose CGPA is greater than 8.5 OR whose semester is 4.
+
+![ACTIVITY17-Q3](Screenshots/ACTIVITY17-Q3.png)
+
+4.	Display registrations whose status is either Registered OR Completed.
+
+![ACTIVITY17-Q4](Screenshots/ACTIVITY17-Q4.png)
+
+**Using NOT**
+
+1.	Display all students who do NOT belong to the MCA department.
+
+![ACTIVITY18-Q1](Screenshots/ACTIVITY18-Q1.png)
+
+2.	Display registrations whose status is NOT Cancelled.
+
+![ACTIVITY18-Q2](Screenshots/ACTIVITY18-Q2.png)
+
+3.	Display students whose CGPA is NOT between 6.0 and 8.0.
+
+![ACTIVITY18-Q3](Screenshots/ACTIVITY18-Q3.png)
+
+4.	Display students who are NOT from Kottayam or Idukki.
+
+![ACTIVITY18-Q4](Screenshots/ACTIVITY18-Q4.png)
+
+5.	Display training programmes whose fees are NOT between ₹3,000 and ₹8,000.
+
+![ACTIVITY18-Q5](Screenshots/ACTIVITY18-Q5.png)
+
+**Combining logical operators**
+
+1.	Display MCA students whose CGPA is greater than 8.0 AND who are in Semester 2 or Semester 4.
+
+![ACTIVITY19-Q1](Screenshots/ACTIVITY19-Q1.png)
+
+2.	Display students who belong to MCA or MBA AND have a CGPA greater than 7.5.
+
+![ACTIVITY19-Q2](Screenshots/ACTIVITY19-Q2.png)
+
+3.	Display registrations that are either Completed with a score greater than 70 OR Registered with a score greater than 80.
+
+![ACTIVITY19-Q3](Screenshots/ACTIVITY19-Q3.png)
+
+4.	Display students who are NOT from Kottayam AND have a CGPA greater than 7.0.
+
+![ACTIVITY19-Q4](Screenshots/ACTIVITY19-Q4.png)
+
+5.	Display students whose CGPA is between 7.0 and 9.0 AND who belong to either MCA or MBA.
+
+![ACTIVITY19-Q5](Screenshots/ACTIVITY19-Q5.png)
+
+**Consolidated Challenge – Placement Officer's Report**
+
+1.	Display all students belonging to MCA and MBA.
+
+![FINAL-Q1](Screenshots/FINAL-Q1.png)
+
+2.	Identify students with CGPA above 8.0.
+
+![FINAL-Q2](Screenshots/FINAL-Q2.png)
+
+3.	Identify students whose CGPA is higher than every student in the BCA department.
+
+![FINAL-Q3](Screenshots/FINAL-Q3.png)
+
+4.	Display students from Kottayam, Idukki and Ernakulam.
+
+![FINAL-Q4](Screenshots/FINAL-Q4.png)
+
+5.	Display students whose names start with 'A' and whose CGPA is above 7.0.
+
+![FINAL-Q5](Screenshots/FINAL-Q5.png)
+
+6.	Display students whose CGPA is between 7.0 and 9.0, excluding students from a specified city.
+
+![FINAL-Q6](Screenshots/FINAL-Q6.png)
+
+7.	Identify students who have completed their training and obtained scores above 75.
+
+![FINAL-Q7](Screenshots/FINAL-Q7.png)
+
+8.	Identify students who have not yet received their training scores.
+
+![FINAL-Q8](Screenshots/FINAL-Q8.png)
+
+9.	Calculate the training fee after applying a 10% discount.
+
+![FINAL-Q9](Screenshots/FINAL-Q9.png)
+
+10.	Insert eligible students into the ScholarshipStudents table using a subquery.
+
+![FINAL-Q10](Screenshots/FINAL-Q10.png)
+
+11.	Update the status of selected registrations.
+
+![FINAL-Q11](Screenshots/FINAL-Q11.png)
+
+12.	Delete cancelled registrations.
+
+![FINAL-Q12](Screenshots/FINAL-Q12.png)
+
+13.	Demonstrate a transaction using COMMIT.
+
+![FINAL-Q13](Screenshots/FINAL-Q13.png)
+
+14.	Demonstrate another transaction using ROLLBACK
+
+![FINAL-Q14](Screenshots/FINAL-Q14.png)
 
